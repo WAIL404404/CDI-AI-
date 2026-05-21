@@ -1,0 +1,6 @@
+{
+  "name": "CDI AI",
+  "description": "Official creative AI Chatbot for the Club de Digitalisation et d'Innovation (CDI) at ENCG Agadir. Featuring a futuristic digital theme, interactive sounds, and advanced thinking mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
